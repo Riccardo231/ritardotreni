@@ -1,22 +1,7 @@
 {
   "timeline": [
     {
-      "ora": "00:45",
-      "score": 0,
-      "classe": "ok"
-    },
-    {
-      "ora": "06:00",
-      "score": 1.6587301587301588,
-      "classe": "ok"
-    },
-    {
-      "ora": "15:33",
-      "score": 1.4782608695652175,
-      "classe": "ok"
-    },
-    {
-      "ora": "22:54",
+      "ora": "03:56",
       "score": 0,
       "classe": "ok"
     }
@@ -24,7 +9,7 @@
   "stazioni": {
     "ivreaandata": {
       "stats": {
-        "total": 1,
+        "total": 2,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -36,7 +21,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 0,
+        "total": 2,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -48,7 +33,7 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 2,
+        "total": 14,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -60,7 +45,7 @@
     },
     "chivassoritorno": {
       "stats": {
-        "total": 2,
+        "total": 13,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -72,7 +57,7 @@
     },
     "torinoandata": {
       "stats": {
-        "total": 2,
+        "total": 5,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -84,7 +69,7 @@
     },
     "torinoritorno": {
       "stats": {
-        "total": 0,
+        "total": 8,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -95,8 +80,8 @@
       "error": null
     }
   },
-  "dataLog": "28/11/2026",
-  "lastUpdate": "28/11/2026, 22:54:05",
+  "dataLog": "29/11/2026",
+  "lastUpdate": "29/11/2026, 03:56:12",
   "totalScore": 0,
   "verdettoAttuale": {
     "cls": "ok",
