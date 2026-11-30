@@ -1,18 +1,8 @@
 {
   "timeline": [
     {
-      "ora": "03:56",
+      "ora": "03:13",
       "score": 0,
-      "classe": "ok"
-    },
-    {
-      "ora": "12:45",
-      "score": 1.650793650793651,
-      "classe": "ok"
-    },
-    {
-      "ora": "21:20",
-      "score": 2.2261904761904763,
       "classe": "ok"
     }
   ],
@@ -31,7 +21,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 1,
+        "total": 3,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -43,45 +33,31 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 8,
-        "delayedCount": 1,
-        "avgDelay": 5,
-        "maxDelay": 5,
+        "total": 4,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": [
-          {
-            "treno": "2043",
-            "orario": "21:18",
-            "luogo": "TORINO PORTA NUOVA",
-            "ritardo": 5
-          }
-        ]
+        "delayedTrains": []
       },
       "error": null
     },
     "chivassoritorno": {
       "stats": {
-        "total": 7,
-        "delayedCount": 1,
-        "avgDelay": 5,
-        "maxDelay": 5,
+        "total": 16,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": [
-          {
-            "treno": "2043",
-            "orario": "21:20",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 5
-          }
-        ]
+        "delayedTrains": []
       },
       "error": null
     },
     "torinoandata": {
       "stats": {
-        "total": 5,
+        "total": 2,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -93,7 +69,7 @@
     },
     "torinoritorno": {
       "stats": {
-        "total": 2,
+        "total": 9,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -104,9 +80,9 @@
       "error": null
     }
   },
-  "dataLog": "29/11/2026",
-  "lastUpdate": "29/11/2026, 21:20:28",
-  "totalScore": 2.2261904761904763,
+  "dataLog": "30/11/2026",
+  "lastUpdate": "30/11/2026, 03:13:37",
+  "totalScore": 0,
   "verdettoAttuale": {
     "cls": "ok",
     "word": "VAI TRANQUILLO",
