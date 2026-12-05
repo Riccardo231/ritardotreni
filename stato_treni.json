@@ -9,12 +9,17 @@
       "ora": "10:50",
       "score": 17.71222577744317,
       "classe": "danger"
+    },
+    {
+      "ora": "19:43",
+      "score": 4.083333333333333,
+      "classe": "ok"
     }
   ],
   "stazioni": {
     "ivreaandata": {
       "stats": {
-        "total": 6,
+        "total": 4,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -26,7 +31,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 7,
+        "total": 3,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -38,36 +43,24 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 22,
-        "delayedCount": 4,
-        "avgDelay": 23.75,
-        "maxDelay": 55,
+        "total": 16,
+        "delayedCount": 2,
+        "avgDelay": 7.5,
+        "maxDelay": 10,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2018",
-            "orario": "10:40",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 55
-          },
-          {
-            "treno": "2023",
-            "orario": "11:18",
-            "luogo": "TORINO PORTA NUOVA",
-            "ritardo": 15
-          },
-          {
-            "treno": "2000",
-            "orario": "11:40",
+            "treno": "2036",
+            "orario": "19:40",
             "luogo": "MILANO CENTRALE",
             "ritardo": 10
           },
           {
-            "treno": "2025",
-            "orario": "12:18",
-            "luogo": "TORINO PORTA NUOVA",
-            "ritardo": 15
+            "treno": "2038",
+            "orario": "20:40",
+            "luogo": "MILANO CENTRALE",
+            "ritardo": 5
           }
         ]
       },
@@ -75,36 +68,24 @@
     },
     "chivassoritorno": {
       "stats": {
-        "total": 23,
-        "delayedCount": 4,
-        "avgDelay": 23.75,
-        "maxDelay": 55,
+        "total": 16,
+        "delayedCount": 2,
+        "avgDelay": 7.5,
+        "maxDelay": 10,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2018",
-            "orario": "10:42",
-            "luogo": "TORINO PORTA NUOVA",
-            "ritardo": 55
-          },
-          {
-            "treno": "2023",
-            "orario": "11:20",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 15
-          },
-          {
-            "treno": "2000",
-            "orario": "11:42",
+            "treno": "2036",
+            "orario": "19:42",
             "luogo": "TORINO PORTA NUOVA",
             "ritardo": 10
           },
           {
-            "treno": "2025",
-            "orario": "12:20",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 15
+            "treno": "2038",
+            "orario": "20:42",
+            "luogo": "TORINO PORTA NUOVA",
+            "ritardo": 5
           }
         ]
       },
@@ -112,22 +93,16 @@
     },
     "torinoandata": {
       "stats": {
-        "total": 7,
-        "delayedCount": 2,
-        "avgDelay": 25,
-        "maxDelay": 45,
+        "total": 8,
+        "delayedCount": 1,
+        "avgDelay": 5,
+        "maxDelay": 5,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2018",
-            "orario": "11:15",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 45
-          },
-          {
-            "treno": "2000",
-            "orario": "12:10",
+            "treno": "2036",
+            "orario": "20:10",
             "luogo": "MILANO CENTRALE",
             "ritardo": 5
           }
@@ -137,36 +112,23 @@
     },
     "torinoritorno": {
       "stats": {
-        "total": 9,
-        "delayedCount": 2,
-        "avgDelay": 17.5,
-        "maxDelay": 20,
+        "total": 5,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": [
-          {
-            "treno": "2023",
-            "orario": "10:54",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 20
-          },
-          {
-            "treno": "2025",
-            "orario": "11:54",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 15
-          }
-        ]
+        "delayedTrains": []
       },
       "error": null
     }
   },
   "dataLog": "05/12/2026",
-  "lastUpdate": "05/12/2026, 10:50:49",
-  "totalScore": 17.71222577744317,
+  "lastUpdate": "05/12/2026, 19:43:27",
+  "totalScore": 4.083333333333333,
   "verdettoAttuale": {
-    "cls": "danger",
-    "word": "PENSACI DUE VOLTE",
-    "sub": "Iniziano i ritardi pesanti sulle tratte principali."
+    "cls": "ok",
+    "word": "VAI TRANQUILLO",
+    "sub": "Treni in linea con le aspettative."
   }
 }
