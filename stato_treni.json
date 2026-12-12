@@ -1,20 +1,34 @@
 {
   "timeline": [
     {
-      "ora": "00:34",
-      "score": 0,
+      "ora": "07:10",
+      "score": 1.3333333333333333,
       "classe": "ok"
-    },
-    {
-      "ora": "13:20",
-      "score": 10.37051676182111,
-      "classe": "warn"
     }
   ],
   "stazioni": {
     "ivreaandata": {
       "stats": {
-        "total": 8,
+        "total": 5,
+        "delayedCount": 1,
+        "avgDelay": 5,
+        "maxDelay": 5,
+        "soppressi": 0,
+        "soppressiTrains": [],
+        "delayedTrains": [
+          {
+            "treno": "11352",
+            "orario": "07:39",
+            "luogo": "NOVARA",
+            "ritardo": 5
+          }
+        ]
+      },
+      "error": null
+    },
+    "ivrearitorno": {
+      "stats": {
+        "total": 6,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -24,85 +38,45 @@
       },
       "error": null
     },
-    "ivrearitorno": {
-      "stats": {
-        "total": 9,
-        "delayedCount": 1,
-        "avgDelay": 35,
-        "maxDelay": 35,
-        "soppressi": 0,
-        "soppressiTrains": [],
-        "delayedTrains": [
-          {
-            "treno": "11326",
-            "orario": "12:50",
-            "luogo": "NOVARA",
-            "ritardo": 35
-          }
-        ]
-      },
-      "error": null
-    },
     "chivassoandata": {
       "stats": {
-        "total": 22,
-        "delayedCount": 1,
-        "avgDelay": 10,
-        "maxDelay": 10,
+        "total": 19,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": [
-          {
-            "treno": "11326",
-            "orario": "13:37",
-            "luogo": "IVREA",
-            "ritardo": 10
-          }
-        ]
+        "delayedTrains": []
       },
       "error": null
     },
     "chivassoritorno": {
       "stats": {
-        "total": 23,
-        "delayedCount": 1,
-        "avgDelay": 10,
-        "maxDelay": 10,
+        "total": 22,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": [
-          {
-            "treno": "11326",
-            "orario": "13:40",
-            "luogo": "NOVARA",
-            "ritardo": 10
-          }
-        ]
+        "delayedTrains": []
       },
       "error": null
     },
     "torinoandata": {
       "stats": {
-        "total": 9,
-        "delayedCount": 1,
-        "avgDelay": 15,
-        "maxDelay": 15,
+        "total": 10,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": [
-          {
-            "treno": "2022",
-            "orario": "13:10",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 15
-          }
-        ]
+        "delayedTrains": []
       },
       "error": null
     },
     "torinoritorno": {
       "stats": {
-        "total": 8,
+        "total": 9,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -113,12 +87,12 @@
       "error": null
     }
   },
-  "dataLog": "11/12/2026",
-  "lastUpdate": "11/12/2026, 13:20:20",
-  "totalScore": 10.37051676182111,
+  "dataLog": "12/12/2026",
+  "lastUpdate": "12/12/2026, 07:10:30",
+  "totalScore": 1.3333333333333333,
   "verdettoAttuale": {
-    "cls": "warn",
-    "word": "VAI CON RISERVA",
-    "sub": "Qualche accumulo di ritardo qua e là."
+    "cls": "ok",
+    "word": "VAI TRANQUILLO",
+    "sub": "Treni in linea con le aspettative."
   }
 }
