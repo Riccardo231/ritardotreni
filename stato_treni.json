@@ -1,15 +1,15 @@
 {
   "timeline": [
     {
-      "ora": "14:28",
-      "score": 0,
+      "ora": "18:52",
+      "score": 2.7231884057971016,
       "classe": "ok"
     }
   ],
   "stazioni": {
     "ivreaandata": {
       "stats": {
-        "total": 8,
+        "total": 6,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -21,7 +21,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 7,
+        "total": 3,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -33,25 +33,51 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 22,
-        "delayedCount": 0,
-        "avgDelay": 0,
-        "maxDelay": 0,
+        "total": 23,
+        "delayedCount": 2,
+        "avgDelay": 7.5,
+        "maxDelay": 10,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": []
+        "delayedTrains": [
+          {
+            "treno": "2059",
+            "orario": "18:41",
+            "luogo": "TORINO PORTA NUOVA",
+            "ritardo": 10
+          },
+          {
+            "treno": "2739",
+            "orario": "18:48",
+            "luogo": "TORINO PORTA NUOVA",
+            "ritardo": 5
+          }
+        ]
       },
       "error": null
     },
     "chivassoritorno": {
       "stats": {
-        "total": 22,
-        "delayedCount": 0,
-        "avgDelay": 0,
-        "maxDelay": 0,
+        "total": 25,
+        "delayedCount": 2,
+        "avgDelay": 7.5,
+        "maxDelay": 10,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": []
+        "delayedTrains": [
+          {
+            "treno": "2059",
+            "orario": "18:42",
+            "luogo": "MILANO PORTA GARIBALDI",
+            "ritardo": 10
+          },
+          {
+            "treno": "2739",
+            "orario": "18:52",
+            "luogo": "IVREA",
+            "ritardo": 5
+          }
+        ]
       },
       "error": null
     },
@@ -80,9 +106,9 @@
       "error": null
     }
   },
-  "dataLog": "15/12/2026",
-  "lastUpdate": "15/12/2026, 14:28:51",
-  "totalScore": 0,
+  "dataLog": "16/12/2026",
+  "lastUpdate": "16/12/2026, 18:52:31",
+  "totalScore": 2.7231884057971016,
   "verdettoAttuale": {
     "cls": "ok",
     "word": "VAI TRANQUILLO",
