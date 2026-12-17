@@ -14,12 +14,17 @@
       "ora": "12:56",
       "score": 1.644927536231884,
       "classe": "ok"
+    },
+    {
+      "ora": "18:52",
+      "score": 3.6474747474747473,
+      "classe": "ok"
     }
   ],
   "stazioni": {
     "ivreaandata": {
       "stats": {
-        "total": 7,
+        "total": 6,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -31,7 +36,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 8,
+        "total": 4,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -43,16 +48,22 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 20,
-        "delayedCount": 1,
+        "total": 24,
+        "delayedCount": 2,
         "avgDelay": 5,
         "maxDelay": 5,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2727",
-            "orario": "12:48",
+            "treno": "2059",
+            "orario": "18:41",
+            "luogo": "TORINO PORTA NUOVA",
+            "ritardo": 5
+          },
+          {
+            "treno": "2739",
+            "orario": "18:48",
             "luogo": "TORINO PORTA NUOVA",
             "ritardo": 5
           }
@@ -62,16 +73,28 @@
     },
     "chivassoritorno": {
       "stats": {
-        "total": 23,
-        "delayedCount": 1,
+        "total": 25,
+        "delayedCount": 3,
         "avgDelay": 5,
         "maxDelay": 5,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2727",
-            "orario": "13:00",
+            "treno": "2059",
+            "orario": "18:42",
+            "luogo": "MILANO PORTA GARIBALDI",
+            "ritardo": 5
+          },
+          {
+            "treno": "11336",
+            "orario": "18:49",
+            "luogo": "NOVARA",
+            "ritardo": 5
+          },
+          {
+            "treno": "2739",
+            "orario": "18:52",
             "luogo": "IVREA",
             "ritardo": 5
           }
@@ -81,13 +104,20 @@
     },
     "torinoandata": {
       "stats": {
-        "total": 8,
-        "delayedCount": 0,
-        "avgDelay": 0,
-        "maxDelay": 0,
+        "total": 11,
+        "delayedCount": 1,
+        "avgDelay": 10,
+        "maxDelay": 10,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": []
+        "delayedTrains": [
+          {
+            "treno": "2004",
+            "orario": "18:55",
+            "luogo": "MILANO PORTA GARIBALDI",
+            "ritardo": 10
+          }
+        ]
       },
       "error": null
     },
@@ -105,8 +135,8 @@
     }
   },
   "dataLog": "17/12/2026",
-  "lastUpdate": "17/12/2026, 12:56:24",
-  "totalScore": 1.644927536231884,
+  "lastUpdate": "17/12/2026, 18:52:01",
+  "totalScore": 3.6474747474747473,
   "verdettoAttuale": {
     "cls": "ok",
     "word": "VAI TRANQUILLO",
