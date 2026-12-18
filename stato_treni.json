@@ -9,23 +9,28 @@
       "ora": "08:16",
       "score": 11.295093795093797,
       "classe": "warn"
+    },
+    {
+      "ora": "15:26",
+      "score": 4.373015873015873,
+      "classe": "ok"
     }
   ],
   "stazioni": {
     "ivreaandata": {
       "stats": {
-        "total": 5,
+        "total": 8,
         "delayedCount": 1,
-        "avgDelay": 5,
-        "maxDelay": 5,
+        "avgDelay": 10,
+        "maxDelay": 10,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2717",
-            "orario": "08:22",
-            "luogo": "TORINO PORTA NUOVA",
-            "ritardo": 5
+            "treno": "11370",
+            "orario": "16:08",
+            "luogo": "NOVARA",
+            "ritardo": 10
           }
         ]
       },
@@ -33,7 +38,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 6,
+        "total": 8,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -45,18 +50,18 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 20,
+        "total": 24,
         "delayedCount": 1,
-        "avgDelay": 25,
-        "maxDelay": 25,
+        "avgDelay": 5,
+        "maxDelay": 5,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2052",
-            "orario": "08:08",
-            "luogo": "MILANO PORTA GARIBALDI",
-            "ritardo": 25
+            "treno": "2031",
+            "orario": "15:18",
+            "luogo": "TORINO PORTA NUOVA",
+            "ritardo": 5
           }
         ]
       },
@@ -65,17 +70,23 @@
     "chivassoritorno": {
       "stats": {
         "total": 21,
-        "delayedCount": 1,
-        "avgDelay": 25,
-        "maxDelay": 25,
+        "delayedCount": 2,
+        "avgDelay": 10,
+        "maxDelay": 15,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2052",
-            "orario": "08:10",
-            "luogo": "TORINO PORTA NUOVA",
-            "ritardo": 25
+            "treno": "2031",
+            "orario": "15:20",
+            "luogo": "MILANO CENTRALE",
+            "ritardo": 5
+          },
+          {
+            "treno": "11370",
+            "orario": "15:23",
+            "luogo": "IVREA",
+            "ritardo": 15
           }
         ]
       },
@@ -83,26 +94,19 @@
     },
     "torinoandata": {
       "stats": {
-        "total": 11,
-        "delayedCount": 1,
-        "avgDelay": 20,
-        "maxDelay": 20,
+        "total": 10,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": [
-          {
-            "treno": "2052",
-            "orario": "08:40",
-            "luogo": "MILANO PORTA GARIBALDI",
-            "ritardo": 20
-          }
-        ]
+        "delayedTrains": []
       },
       "error": null
     },
     "torinoritorno": {
       "stats": {
-        "total": 8,
+        "total": 9,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -114,11 +118,11 @@
     }
   },
   "dataLog": "18/12/2026",
-  "lastUpdate": "18/12/2026, 08:16:52",
-  "totalScore": 11.295093795093797,
+  "lastUpdate": "18/12/2026, 15:26:35",
+  "totalScore": 4.373015873015873,
   "verdettoAttuale": {
-    "cls": "warn",
-    "word": "VAI CON RISERVA",
-    "sub": "Qualche accumulo di ritardo qua e là."
+    "cls": "ok",
+    "word": "VAI TRANQUILLO",
+    "sub": "Treni in linea con le aspettative."
   }
 }
