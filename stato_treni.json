@@ -19,12 +19,17 @@
       "ora": "17:40",
       "score": 6.013949013949014,
       "classe": "warn"
+    },
+    {
+      "ora": "21:29",
+      "score": 9.031746031746032,
+      "classe": "warn"
     }
   ],
   "stazioni": {
     "ivreaandata": {
       "stats": {
-        "total": 5,
+        "total": 2,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -36,7 +41,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 5,
+        "total": 1,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -48,18 +53,18 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 22,
+        "total": 7,
         "delayedCount": 1,
-        "avgDelay": 15,
-        "maxDelay": 15,
+        "avgDelay": 20,
+        "maxDelay": 20,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2032",
-            "orario": "17:40",
+            "treno": "2040",
+            "orario": "21:40",
             "luogo": "MILANO CENTRALE",
-            "ritardo": 15
+            "ritardo": 20
           }
         ]
       },
@@ -67,18 +72,18 @@
     },
     "chivassoritorno": {
       "stats": {
-        "total": 21,
+        "total": 6,
         "delayedCount": 1,
-        "avgDelay": 15,
-        "maxDelay": 15,
+        "avgDelay": 20,
+        "maxDelay": 20,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2032",
-            "orario": "17:42",
+            "treno": "2040",
+            "orario": "21:42",
             "luogo": "TORINO PORTA NUOVA",
-            "ritardo": 15
+            "ritardo": 20
           }
         ]
       },
@@ -86,18 +91,18 @@
     },
     "torinoandata": {
       "stats": {
-        "total": 9,
+        "total": 5,
         "delayedCount": 1,
-        "avgDelay": 10,
-        "maxDelay": 10,
+        "avgDelay": 15,
+        "maxDelay": 15,
         "soppressi": 0,
         "soppressiTrains": [],
         "delayedTrains": [
           {
-            "treno": "2032",
-            "orario": "18:11",
+            "treno": "2040",
+            "orario": "22:11",
             "luogo": "MILANO CENTRALE",
-            "ritardo": 10
+            "ritardo": 15
           }
         ]
       },
@@ -105,7 +110,7 @@
     },
     "torinoritorno": {
       "stats": {
-        "total": 8,
+        "total": 2,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -117,8 +122,8 @@
     }
   },
   "dataLog": "26/12/2026",
-  "lastUpdate": "26/12/2026, 17:40:40",
-  "totalScore": 6.013949013949014,
+  "lastUpdate": "26/12/2026, 21:29:54",
+  "totalScore": 9.031746031746032,
   "verdettoAttuale": {
     "cls": "warn",
     "word": "VAI CON RISERVA",
