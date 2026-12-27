@@ -14,12 +14,17 @@
       "ora": "15:01",
       "score": 0,
       "classe": "ok"
+    },
+    {
+      "ora": "20:12",
+      "score": 2.75,
+      "classe": "ok"
     }
   ],
   "stazioni": {
     "ivreaandata": {
       "stats": {
-        "total": 5,
+        "total": 3,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -31,7 +36,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 5,
+        "total": 2,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -43,7 +48,7 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 20,
+        "total": 13,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -55,7 +60,7 @@
     },
     "chivassoritorno": {
       "stats": {
-        "total": 21,
+        "total": 12,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -68,18 +73,31 @@
     "torinoandata": {
       "stats": {
         "total": 8,
-        "delayedCount": 0,
-        "avgDelay": 0,
-        "maxDelay": 0,
+        "delayedCount": 2,
+        "avgDelay": 12.5,
+        "maxDelay": 20,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": []
+        "delayedTrains": [
+          {
+            "treno": "2036",
+            "orario": "20:11",
+            "luogo": "MILANO CENTRALE",
+            "ritardo": 20
+          },
+          {
+            "treno": "2038",
+            "orario": "21:11",
+            "luogo": "MILANO CENTRALE",
+            "ritardo": 5
+          }
+        ]
       },
       "error": null
     },
     "torinoritorno": {
       "stats": {
-        "total": 8,
+        "total": 4,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -91,8 +109,8 @@
     }
   },
   "dataLog": "27/12/2026",
-  "lastUpdate": "27/12/2026, 15:01:17",
-  "totalScore": 0,
+  "lastUpdate": "27/12/2026, 20:12:06",
+  "totalScore": 2.75,
   "verdettoAttuale": {
     "cls": "ok",
     "word": "VAI TRANQUILLO",
