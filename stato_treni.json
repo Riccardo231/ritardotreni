@@ -9,6 +9,11 @@
       "ora": "07:38",
       "score": 0,
       "classe": "ok"
+    },
+    {
+      "ora": "15:01",
+      "score": 0,
+      "classe": "ok"
     }
   ],
   "stazioni": {
@@ -26,7 +31,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 4,
+        "total": 5,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -37,16 +42,32 @@
       "error": null
     },
     "chivassoandata": {
-      "stats": null,
-      "error": "The operation was aborted due to timeout"
+      "stats": {
+        "total": 20,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
+        "soppressi": 0,
+        "soppressiTrains": [],
+        "delayedTrains": []
+      },
+      "error": null
     },
     "chivassoritorno": {
-      "stats": null,
-      "error": "The operation was aborted due to timeout"
+      "stats": {
+        "total": 21,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
+        "soppressi": 0,
+        "soppressiTrains": [],
+        "delayedTrains": []
+      },
+      "error": null
     },
     "torinoandata": {
       "stats": {
-        "total": 9,
+        "total": 8,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -58,7 +79,7 @@
     },
     "torinoritorno": {
       "stats": {
-        "total": 7,
+        "total": 8,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -70,7 +91,7 @@
     }
   },
   "dataLog": "27/12/2026",
-  "lastUpdate": "27/12/2026, 07:38:10",
+  "lastUpdate": "27/12/2026, 15:01:17",
   "totalScore": 0,
   "verdettoAttuale": {
     "cls": "ok",
