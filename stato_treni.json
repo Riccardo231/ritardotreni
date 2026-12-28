@@ -1,30 +1,15 @@
 {
   "timeline": [
     {
-      "ora": "01:08",
+      "ora": "04:22",
       "score": 0,
-      "classe": "ok"
-    },
-    {
-      "ora": "07:38",
-      "score": 0,
-      "classe": "ok"
-    },
-    {
-      "ora": "15:01",
-      "score": 0,
-      "classe": "ok"
-    },
-    {
-      "ora": "20:12",
-      "score": 2.75,
       "classe": "ok"
     }
   ],
   "stazioni": {
     "ivreaandata": {
       "stats": {
-        "total": 3,
+        "total": 6,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -36,7 +21,7 @@
     },
     "ivrearitorno": {
       "stats": {
-        "total": 2,
+        "total": 7,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -48,7 +33,7 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 13,
+        "total": 4,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -60,7 +45,7 @@
     },
     "chivassoritorno": {
       "stats": {
-        "total": 12,
+        "total": 3,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -73,31 +58,18 @@
     "torinoandata": {
       "stats": {
         "total": 8,
-        "delayedCount": 2,
-        "avgDelay": 12.5,
-        "maxDelay": 20,
+        "delayedCount": 0,
+        "avgDelay": 0,
+        "maxDelay": 0,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": [
-          {
-            "treno": "2036",
-            "orario": "20:11",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 20
-          },
-          {
-            "treno": "2038",
-            "orario": "21:11",
-            "luogo": "MILANO CENTRALE",
-            "ritardo": 5
-          }
-        ]
+        "delayedTrains": []
       },
       "error": null
     },
     "torinoritorno": {
       "stats": {
-        "total": 4,
+        "total": 10,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -108,9 +80,9 @@
       "error": null
     }
   },
-  "dataLog": "27/12/2026",
-  "lastUpdate": "27/12/2026, 20:12:06",
-  "totalScore": 2.75,
+  "dataLog": "28/12/2026",
+  "lastUpdate": "28/12/2026, 04:22:57",
+  "totalScore": 0,
   "verdettoAttuale": {
     "cls": "ok",
     "word": "VAI TRANQUILLO",
