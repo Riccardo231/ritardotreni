@@ -9,6 +9,11 @@
       "ora": "05:58",
       "score": 0,
       "classe": "ok"
+    },
+    {
+      "ora": "14:26",
+      "score": 0.8253968253968255,
+      "classe": "ok"
     }
   ],
   "stazioni": {
@@ -38,7 +43,7 @@
     },
     "chivassoandata": {
       "stats": {
-        "total": 21,
+        "total": 22,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -51,18 +56,25 @@
     "chivassoritorno": {
       "stats": {
         "total": 21,
-        "delayedCount": 0,
-        "avgDelay": 0,
-        "maxDelay": 0,
+        "delayedCount": 1,
+        "avgDelay": 5,
+        "maxDelay": 5,
         "soppressi": 0,
         "soppressiTrains": [],
-        "delayedTrains": []
+        "delayedTrains": [
+          {
+            "treno": "2029",
+            "orario": "14:20",
+            "luogo": "MILANO CENTRALE",
+            "ritardo": 5
+          }
+        ]
       },
       "error": null
     },
     "torinoandata": {
       "stats": {
-        "total": 11,
+        "total": 10,
         "delayedCount": 0,
         "avgDelay": 0,
         "maxDelay": 0,
@@ -86,8 +98,8 @@
     }
   },
   "dataLog": "29/12/2026",
-  "lastUpdate": "29/12/2026, 05:58:43",
-  "totalScore": 0,
+  "lastUpdate": "29/12/2026, 14:26:32",
+  "totalScore": 0.8253968253968255,
   "verdettoAttuale": {
     "cls": "ok",
     "word": "VAI TRANQUILLO",
